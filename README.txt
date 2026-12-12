@@ -9,3 +9,5 @@ Presented by:
 Yerdaulet Dauletbek
 Bakbergenov Alibek
 Kutay Baydemir
+
+Open file in google collab (GPU T4) and press Run All
